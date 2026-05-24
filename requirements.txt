@@ -1,0 +1,16 @@
+pandas
+numpy
+matplotlib
+seaborn
+scikit-learn
+statsmodels
+statsforecast
+mlforecast
+neuralforecast
+prophet
+torch
+utilsforecast
+jupyter
+nbconvert
+nbformat
+tabulate
